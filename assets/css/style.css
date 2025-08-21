@@ -1,0 +1,101 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero {
+    height: 100vh;
+    background-size: cover;
+    background-color: #f8f9fa;
+    background-image: url('../images/railway-background.png');
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.hero-section {
+    position: relative;
+    height: 90vh;
+    background: url('../images/railway-background.png') no-repeat center center/cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.mb-4 {
+    position: relative;
+    z-index: 1;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.hero-content h1 {
+    color: #fff;
+    text-shadow: 2px 2px 4px #000;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 30px;
+    color: #30c1fa;
+    text-shadow: 2px 2px 4px #1f2020;
+}
+
+.btn-custom {
+    padding: 8px 24px;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    margin-top: 1px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.card-img-top {
+    border-radius: 8px;
+    transition: transform 0.3s ease;    
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.03);
+}
+
+
+    .bg-payment {
+      background-image: url('../images/railway-background.png'); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
